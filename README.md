@@ -13,7 +13,7 @@ This solution implements a Point-To-Site (P2S) VPN with certificate-based authen
 
 The complete infrastructure design is detailed in the following diagram:
 
-*(Insert diagram here)*
+![Azure VPN Architecture](https://skillimages.blob.core.windows.net/skillimages/azure-vpn-diagram.drawio%20%281%29.png)
 
 ### Key Architecture Components
 
